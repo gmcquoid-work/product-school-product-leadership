@@ -4,17 +4,17 @@
 
 ## 1. Trade-off memo
 
-> **Rock 1:** Add a photo markup and annotation tool for field teams (supports KR1): Adding this feature will improve collaboration on Meridian and make it easier to enhance the photos and information for sharing, similar to how they currently use WhatsApp. This will help increase field teams' use of Meridian.
+> **Rock 1:** Add in-app photo markup and annotation for field teams (supports KR1) - This lets field teams mark up and share site photos in Meridian, as they do in WhatsApp now. It moves site issue and status capture out of WhatsApp and into Meridian..
 >
-> **Rock 2:** Enable push notifications for schedule changes (supports KR2): By enabling push notifications for schedule changes, this supports two-way alerting, improves project workflow and provides a visible response from the office. This helps make it a sticky product, keeping users using and referring to Meridian for information.
+> **Rock 2:** Enable two-way push notifications for field issues and schedule changes (supports KR2) - The office is alerted when a field issue is raised. The field is alerted when the office acts on it or changes the schedule. This closes the response loop, shows the office's response and makes Meridian sticky.
 >
-> **Rock 3:** Simplify the daily log: reduce from 14 required fields to 4 (supports KR1): By taking this feedback and simplifying the daily log, we should improve the speed at which field teams can complete the daily log
+> **Rock 3:** Simplify the daily log from 14 required fields to 4 (supports KR1 and KR3) - Acting on field feedback, a shorter log makes daily logging a quick end-of-shift habit.
 >
-> **Hard no 1:** Build an automated compliance checklist generator: Building an automated compliance checklist generator is an office enhancement and detracts from our objective of supporting field teams and using Meridian more effectively
+> **Hard no 1:**Build an automated compliance checklist generator - It's an office-only enhancement that doesn't touch the field-to-office loop, so it pulls focus from our objective of supporting field teams.
 >
-> **Hard no 2:** Build a subcontractor portal with document sharing: Building a subcontractor portal is more focused on enterprise capability, which we have agreed is a hard no for the next 12 months. This is also high effort and does not align with our objective.
+> **Hard no 2:** Build a subcontractor portal with document sharing - A subcontractor portal is an enterprise capability, which we've agreed is a hard no for the next 12 months. It's also high effort and doesn't fit our objective.
 >
-> **Hard no 3:** Add real-time weather data to the scheduling module: The scheduling module is an enterprise feature that we've agreed not to focus on for the next 12 months.
+> **Hard no 3:** Add real-time weather data to the scheduling module - The scheduling module is an enterprise feature we've agreed not to focus on for the next 12 months..
 
 ## 2. Outcome roadmap
 
